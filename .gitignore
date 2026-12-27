@@ -1,0 +1,9 @@
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+tidb-data/
+tidb-deploy/
+*.tar.gz
+dump_output/
